@@ -2,7 +2,7 @@
 name: tca-vrs-explainer-production
 description: Plan, script, produce, animate, synchronize, quality-check, or deliver short educational technology explainer videos for TheCodedAdventure (TCA) on Reels, Shorts, or similar vertical-video platforms. Use when creating or revising a TCA video, script, storyboard, timing map, animation, thumbnail, or production standard.
 metadata:
-  version: "2.3.0"
+  version: "2.3.1"
 ---
 
 # TCA VRS Explainer Production
@@ -51,6 +51,7 @@ Apply this workflow to create accurate, clear, professionally produced short-for
 - Treat the latest user-approved videos and feedback as the strongest references. Preserve unaffected earlier standards when a rule changes.
 - Convert material feedback into the smallest reusable rule; record the observation, scope, resulting rule, acceptance check, date, and version in `references/05-reference-videos-feedback-and-change-log.md`.
 - Keep one canonical version in the repository. Update the version and relevant handbook copy together. Platform-specific setup notes belong in `adapters/`, never as competing copies of the production rules.
+- Commit every editable Markdown file changed for a TCA production or its standards to this repository's `main` branch. Map workspace-specific instructions and handbook files to the corresponding `SKILL.md` or `references/` file. If the workspace has no Git checkout, use the connected GitHub tools. Keep synced source folders read-only and never commit their files.
 
 ## Reference guide
 
