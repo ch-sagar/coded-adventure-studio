@@ -1,4 +1,4 @@
-# TCA VRS Production Handbook v2.2
+# TCA VRS Production Handbook v2.3
 
 This reference set is included with the `tca-vrs-explainer-production` skill. Follow the root `SKILL.md` for the portable workflow; these files provide detailed content, visual, audio, production, and change-control standards.
 
