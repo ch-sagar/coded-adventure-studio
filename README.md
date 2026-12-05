@@ -1,6 +1,6 @@
 # TCA VRS Explainer Production Skill
 
-**Version:** 2.3.0 (stored in the skill frontmatter)  
+**Version:** 2.3.1 (stored in the skill frontmatter)  
 **Canonical skill:** [`SKILL.md`](SKILL.md)
 
 This package carries TheCodedAdventure's short-form technology-video workflow across compatible AI assistants. The production rules live in one skill and a set of referenced handbook files. Small adapter notes explain how to place that same package in different products.
@@ -9,7 +9,7 @@ This package carries TheCodedAdventure's short-form technology-video workflow ac
 
 1. Keep this folder as the canonical copy in your GitHub repository.
 2. Install or upload the same package in the assistant you use. Follow its adapter note; a GitHub repository does not automatically install or activate a skill in every product.
-3. When improving the standard, edit this canonical folder once, update the version and change log, then reinstall/update the package in each assistant. Do not edit platform-installed copies as the source of truth.
+3. When improving the standard, edit this canonical folder once, update the version and change log, commit every changed Markdown file to `main`, then reinstall/update the package in each assistant. Sync workspace instruction/handbook edits to the matching canonical file here before committing. Do not edit platform-installed copies as the source of truth.
 4. To avoid duplicate versions, remove or replace the installed skill with the same stable name, `tca-vrs-explainer-production`, when updating it.
 
 The package is self-contained. `SKILL.md` points to the accompanying `references/` files using relative paths. The current TCA voice preset is in `references/tca-production-profile.md`; provider setup is not required by the core skill.
