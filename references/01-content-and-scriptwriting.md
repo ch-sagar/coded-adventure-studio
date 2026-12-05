@@ -8,6 +8,16 @@ Write short, accurate explainers that retain meaningful technical language while
 
 Use the established arc: hook → introduction → step-by-step development → payoff → deliberate closing/sign-off. Target about 2.5 spoken words per second unless the user specifies otherwise. Keep narration conversational and easy to say aloud. Every sentence should advance the explanation, example, story or payoff.
 
+Target length is about 60–90 seconds for Reels/Shorts. Split longer topics into a numbered series, each with its own hook and closing line.
+
+## Language
+
+Scripts are written in English or Hinglish: conversational Roman Hindi with English technical terms (for example “DNS ka matlab Domain Name System hai”). Confirm the language at scoping and keep one language per script unless the user asks for a mix. Keep technical terms in English in both languages so viewers can search them.
+
+## Third-party content
+
+Do not name or show third-party brands, logos, artwork or franchise material (streaming, search, social, film and TV brands, game or book franchises) on screen or in the script. Use a generic stand-in instead (“a streaming service”, “a search engine”, “a fantasy film series”). Do not imply endorsement by any brand.
+
 ## Required final line
 
 End every script with this exact spoken call-to-action as its own final narration line, after the explanation and any closing joke or sign-off:

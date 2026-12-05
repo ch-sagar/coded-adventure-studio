@@ -29,6 +29,15 @@ Do not turn one-off preferences into permanent rules unless the user intends the
 
 ## Change log
 
+### v2.4.0 — 2026-12-06
+
+- **Observation:** Five skill-made videos (database indexes, sorting hat, Google.com, Netflix, OSI goa) were reviewed against the approved DNS-style reference. The skill's output used flat cards and text headlines, lacked a progress rail, state chips and depth-lit objects, held compositions for 5–12 seconds, included third-party logos or franchise branding (Google, Netflix, HBO/Harry Potter), and had inconsistent footers and endings.
+- **User preference:** Match the DNS-style look (kinetic keyword highlights, state chips, progress rail, depth-lit recurring objects, Hinglish narration). Narration in both English and Hinglish. Footer brand is `© TheCodedAdventure`. Commit the changes to `main`.
+- **Rule change:** Added the DNS-style visual kit and signature patterns (`SKILL.md` §4, `references/02`). Replaced the old ban on on-screen subtitles with a rule allowing synced keyword highlights, not full transcripts. Added language, length (60–90 s) and third-party content rules (`references/01`). Added the automated render check `scripts/qa_check.py` and the footer and blank-frame checks (`references/04`).
+- **Scope:** All future TCA VRS explainers. Existing videos are not re-rendered.
+- **Acceptance check:** Run `scripts/qa_check.py` on the next render: no unchanged hold above 4 s, no near-blank frames unless deliberate, export at 1080×1920 and 30 FPS. Manually confirm the keyword highlights, state chips, progress rail, footer, and closing line. Confirm no third-party logos appear on screen.
+- **Open items:** The Hinglish voice preset is not yet chosen (the current preset is English). The checker's caption blind spot is known.
+
 ### v2.3.1 — 2026-12-05
 
 - Commit every editable Markdown change made for TCA productions or their standards to the canonical repository's `main` branch. Map workspace-specific instruction and handbook files to the matching `SKILL.md` or `references/` file; keep synced source folders read-only.

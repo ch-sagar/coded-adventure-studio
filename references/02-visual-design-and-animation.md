@@ -12,6 +12,24 @@ Maintain consistent typography, spacing, contrast and vector-quality rendering. 
 - Check usage rights and required attribution before using third-party assets. Use custom SVG vectors for accurate diagrams, arrows, simple interface elements and labels.
 - Keep chosen character and object artwork consistent in scale, crop, color treatment and proportions across scenes. Animate these assets through meaningful staging and state changes rather than rebuilding them from primitive shapes.
 
+## DNS-style visual kit (adopted v2.4.0)
+
+Use these patterns in every explainer. They give the series its professional, consistent look.
+
+- **Depth and lighting:** render or source objects with soft shading, subtle rim light and a contact shadow, so they read as physical objects on a dark stage rather than flat cards. Use the same light direction in every scene.
+- **Object kit:** define each recurring object once (device, server, DNS chip, cache, database) with its named states (idle, active, failed, updated). Reuse the same asset in every scene where it appears.
+- **Kinetic headline:** the top title is large and bold. Highlight the key term as it is spoken, using word-level timestamps.
+- **State chips:** place a short all-caps chip below the stage naming each beat. Use teal for success, red for failure, amber for warnings.
+- **Progress rail:** for any multi-step process, keep a thin rail across the top with the stages and the active stage highlighted. Its labels must stay legible at phone size.
+- **Numbered routes:** draw multi-hop paths as dashed, directional segments numbered in the real order. Move a highlight or packet along the same path.
+- **Failure and recovery:** show the failure in red and the fix in teal, for example a cache miss followed by a fresh lookup.
+- **Characters:** when a character helps tell the story, use cohesive illustrated people in the style of the approved Deadlock thumbnail (clear expression, consistent palette, the same outfit and proportions every time). Introduce them when the narration introduces them.
+- **Payoff:** end on a clear payoff card, then the required closing line.
+
+## Series footer
+
+Every explainer uses the same lower-left label (the topic or series identifier) and `© TheCodedAdventure` at lower right. Do not use other brand names in the footer.
+
 ## Netflix-derived reusable frame template
 
 Carry forward the layout the user approved from `netflix-explainer/`:
@@ -39,7 +57,7 @@ Core principle: visuals explain the concept; they are not decoration. Convert im
 - Keep the full frame/camera still by default. Move it only to travel between meaningful objects or enter a detail that improves understanding; give each move a clear source and destination, then let it settle. Avoid continuous whole-frame pans/zooms, repeated nudges, and movement that does not clarify the narration.
 - Meaningful progression every 3–4 seconds can come from object or diagram changes while the frame stays steady. Vary scale and composition when it helps comprehension, preserving orientation and continuity. Avoid excessive transitions, random movement, and static slide pacing.
 - Build arrows from clear origin to destination, with integrated arrowheads and indicators that follow the same path and direction. Keep labels centered in cohesive components and prevent crossings, overlaps or ambiguous ownership.
-- Use short contextual labels. Do not default to large persistent subtitles or duplicate narration verbatim on screen.
+- Use short contextual labels. Headline keywords may be highlighted in sync with the narration; do not put the full narration on screen word for word.
 - Keep named and meaning-critical content inside the centered platform safe area; edge placement is acceptable only for secondary elements whose partial obstruction does not affect comprehension.
 - The first frame introduces the question, not an early character portrait. The ending resolves the explanation before the sign-off.
 

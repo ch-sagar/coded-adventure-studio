@@ -19,9 +19,20 @@ Follow any user-approved platform or format requirements that differ from these 
 
 Before delivery inspect at least two representative preview frames and the rendered video at the opening, character introduction (if any), complex diagrams/arrows, payoff and closing. Inspect more points for complex motion. Listen to the full audio against the picture or use a reliable playback review that covers the full timeline.
 
+Run the automated render check on every export before the manual review:
+
+```
+python3 scripts/qa_check.py path/to/final.mp4
+```
+
+It reports resolution, frame rate, codecs, unchanged holds over 4 seconds, and near-blank frames. A flagged hold is a prompt to look at that moment; a clear hold is not automatically a failure, and a passing result does not replace the manual review. Known limit: small caption changes count as motion, so holds where only text changes can be missed.
+
 Check and fix:
 
 - No unchanged composition runs beyond 3–4 seconds; meaningful motion is connected to the explanation.
+- No near-blank frames between scenes, unless they are a deliberate fade or beat.
+- No third-party logos, artwork or franchise branding appear on screen (see the Third-party content rule in the script reference).
+- The footer uses the series identifier at lower left and `© TheCodedAdventure` at lower right, and the required closing line is the final narration line.
 - Visual claims, object relationships, arrow direction and process order are accurate.
 - Header, title, footer and copyright remain consistent and inside safe areas.
 - Reels/Shorts interface overlays do not cover names, titles or other meaning-critical content; edge elements are secondary and safe to obscure.
