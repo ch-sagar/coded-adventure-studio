@@ -6,6 +6,12 @@ Use the existing VRS visual language as the default: dark navy background, teal 
 
 Maintain consistent typography, spacing, contrast and vector-quality rendering. Use professionally illustrated, recognisable characters when a person helps explain the story. Preserve identity and proportions across appearances; introduce characters when narration introduces them, then let systems, objects and diagrams lead.
 
+## Character and object assets
+
+- Prefer cohesive, ready-made character or object illustrations from reputable third-party libraries. Use an image-generation tool when a suitable asset is unavailable. Do not hand-draw recognizable people or detailed illustrative props from scratch as SVG vectors; this has repeatedly produced generic, visibly weak artwork.
+- Check usage rights and required attribution before using third-party assets. Use custom SVG vectors for accurate diagrams, arrows, simple interface elements and labels.
+- Keep chosen character and object artwork consistent in scale, crop, color treatment and proportions across scenes. Animate these assets through meaningful staging and state changes rather than rebuilding them from primitive shapes.
+
 ## Netflix-derived reusable frame template
 
 Carry forward the layout the user approved from `netflix-explainer/`:
@@ -28,9 +34,10 @@ Secondary visual blocks and decorative motion may sit closer to the edges if the
 
 Core principle: visuals explain the concept; they are not decoration. Convert important narration into visible state changes, flows, comparisons, dependencies, ownership or outcomes. Use relevant topic assets (accounts for banking, servers and storage for cloud, and so on).
 
-- No unchanged composition should hold for longer than 3–4 seconds. Plan a meaningful change within that interval: reveal a step, move a packet along its actual route, update a state, shift focus, transform a diagram, or change camera/framing to clarify the next idea.
+- No unchanged composition should hold for longer than 3–4 seconds. Plan a meaningful change within that interval: reveal a step, move a packet along its actual route, update a state, shift focus, or transform a diagram. The camera does not need to move for this progression.
 - Motion can continue within a held composition, but ambient pulses alone do not satisfy the rule. Viewers should see clear visual progression tied to narration.
-- Vary scale and composition across a sequence while preserving orientation and continuity. Avoid excessive transitions, random movement, and static slide pacing.
+- Keep the full frame/camera still by default. Move it only to travel between meaningful objects or enter a detail that improves understanding; give each move a clear source and destination, then let it settle. Avoid continuous whole-frame pans/zooms, repeated nudges, and movement that does not clarify the narration.
+- Meaningful progression every 3–4 seconds can come from object or diagram changes while the frame stays steady. Vary scale and composition when it helps comprehension, preserving orientation and continuity. Avoid excessive transitions, random movement, and static slide pacing.
 - Build arrows from clear origin to destination, with integrated arrowheads and indicators that follow the same path and direction. Keep labels centered in cohesive components and prevent crossings, overlaps or ambiguous ownership.
 - Use short contextual labels. Do not default to large persistent subtitles or duplicate narration verbatim on screen.
 - Keep named and meaning-critical content inside the centered platform safe area; edge placement is acceptable only for secondary elements whose partial obstruction does not affect comprehension.
