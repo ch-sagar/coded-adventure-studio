@@ -29,6 +29,10 @@ Do not turn one-off preferences into permanent rules unless the user intends the
 
 ## Change log
 
+### v2.3.1 — 2026-12-05
+
+- Commit every editable Markdown change made for TCA productions or their standards to the canonical repository's `main` branch. Map workspace-specific instruction and handbook files to the matching `SKILL.md` or `references/` file; keep synced source folders read-only.
+
 ### v2.3.0 — 2026-12-05
 
 - **Observation:** Hand-drawn SVG characters and detailed props did not match the expected illustration quality. The latest reel also used unnecessary movement across the entire frame, making camera motion feel forced.
