@@ -29,6 +29,14 @@ Do not turn one-off preferences into permanent rules unless the user intends the
 
 ## Change log
 
+### v2.3.0 — 2026-12-05
+
+- **Observation:** Hand-drawn SVG characters and detailed props did not match the expected illustration quality. The latest reel also used unnecessary movement across the entire frame, making camera motion feel forced.
+- **User preference:** Source character and object artwork from third-party libraries or generation tools instead of drawing them as vectors. Keep camera movement purposeful and let the frame stay still when only the subject or diagram needs to change.
+- **Rule change:** Prefer polished, consistent library or generated artwork for recognizable characters and detailed illustrative objects; use custom SVG for diagrams, arrows, simple UI and labels. Keep the camera stable by default. Move between clear focal objects only when the move clarifies narration, then settle. Meaningful progression every 3–4 seconds can come from object or diagram changes without moving the full frame.
+- **Scope:** Future TCA VRS explainers while preserving topic-specific style and user-approved choices.
+- **Acceptance check:** Preview character and object assets before rendering. For every planned camera move, specify its source, destination and narration purpose. Review the final cut for forced or repeated full-frame movement.
+
 ### v2.2.0 — 2026-12-04
 
 - Require the exact spoken line “Follow for more tech explained simply.” as the final narration line of every script unless the user explicitly changes or omits it.
