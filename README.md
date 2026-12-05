@@ -1,6 +1,6 @@
 # TCA VRS Explainer Production Skill
 
-**Version:** 2.2.0 (stored in the skill frontmatter)  
+**Version:** 2.3.0 (stored in the skill frontmatter)  
 **Canonical skill:** [`SKILL.md`](SKILL.md)
 
 This package carries TheCodedAdventure's short-form technology-video workflow across compatible AI assistants. The production rules live in one skill and a set of referenced handbook files. Small adapter notes explain how to place that same package in different products.
