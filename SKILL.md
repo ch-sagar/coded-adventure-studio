@@ -2,7 +2,7 @@
 name: tca-vrs-explainer-production
 description: Plan, script, produce, animate, synchronize, quality-check, or deliver short educational technology explainer videos for TheCodedAdventure (TCA) on Reels, Shorts, or similar vertical-video platforms. Use when creating or revising a TCA video, script, storyboard, timing map, animation, thumbnail, or production standard.
 metadata:
-  version: "2.2.0"
+  version: "2.3.0"
 ---
 
 # TCA VRS Explainer Production
@@ -33,10 +33,10 @@ Apply this workflow to create accurate, clear, professionally produced short-for
 
 ## 4. Visual system and motion
 
-- Use TCA's established identity unless the user approves a change: dark navy, teal flows/success, restrained amber warnings, light text, subtle grid, cohesive vector art, and relevant topic-specific objects. Characters are consistent identifiers; diagrams and topic objects lead after introductions.
+- Use TCA's established identity unless the user approves a change: dark navy, teal flows/success, restrained amber warnings, light text, subtle grid, cohesive illustrations, and relevant topic-specific objects. Prefer polished characters and detailed illustrative objects from reputable third-party asset libraries; use image-generation tools when suitable library assets are unavailable. Check usage rights and attribution. Reserve custom SVG vectors for diagrams, arrows, simple interface elements, and labels. Characters are consistent identifiers; diagrams and topic objects lead after introductions.
 - Adapt the approved Netflix-video composition as a reusable TCA template: compact top section label/accent, large scene title, optional concise context, dominant topic-specific visual, lower divider, series identifier, and `© TheCodedAdventure` footer. Adapt it to the topic; do not imply third-party endorsement or reuse uncleared protected assets.
 - Keep the essential composition centered inside a safe area for Reels/Shorts UI overlays. Names, titles, labels, and meaning-critical content must remain fully visible. Only secondary objects/decorative movement may approach edges, and only if obscuring them loses no meaning. Keep footer/copyright safe too.
-- No unchanged composition may last beyond 3–4 seconds. Use meaningful changes tied to narration: reveal a step, update a state, trace a real path, refocus, or transform a diagram. Ambient motion alone does not count. Avoid clutter, excessive transitions, large persistent subtitles, and word-for-word narration on screen.
+- No unchanged composition may last beyond 3–4 seconds. Use meaningful changes tied to narration: reveal a step, update a state, trace a real path, refocus, or transform a diagram; the camera does not need to move for this progression. Keep the full frame/camera still by default. Move it only to travel between meaningful objects or enter a detail that improves understanding; give each move a clear source and destination, then let it settle. Avoid continuous whole-frame pans/zooms, repeated nudges, and movement that does not clarify the narration. Ambient motion alone does not count. Avoid clutter, excessive transitions, large persistent subtitles, and word-for-word narration on screen.
 - Diagrams must accurately show relationships, direction, ownership, dependencies, and state. Arrows need clear origins/destinations, integrated arrowheads, smooth paths, and indicators that follow the real path.
 
 ## 5. Render, inspect, deliver
